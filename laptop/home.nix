@@ -13,8 +13,8 @@
 
   programs.alkshell = {
     enable = true;
-    iconTheme = "Reversal-black-dark";
-    settings = { version = 1; profile = "minimal"; };
+    iconTheme = "NoExiste";
+    settings = { version = 1; };
   };
 
   home.username = "alonso";
