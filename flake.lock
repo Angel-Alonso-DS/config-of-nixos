@@ -10,16 +10,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1796794023,
-        "narHash": "sha256-FVja4466mvTjPo2LfDc+2IH581cfjYcC0HKS7FrDg+0=",
-        "ref": "n1a-core",
-        "rev": "72ebe3c05ebbe0cff8080a8417892362b5a78786",
+        "lastModified": 1796796103,
+        "narHash": "sha256-xPQzFGKrnvI3p1nrryKgPe0DGOvIsazXovhGJmXbgu4=",
+        "ref": "n1b-core",
+        "rev": "c500dcecb956f9252748651f99e9f33bb23e4638",
         "revCount": 10,
         "type": "git",
         "url": "file:///home/alonso/Documentos/GitRepos/Alkshell"
       },
       "original": {
-        "ref": "n1a-core",
+        "ref": "n1b-core",
         "type": "git",
         "url": "file:///home/alonso/Documentos/GitRepos/Alkshell"
       }
