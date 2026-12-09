@@ -13,7 +13,7 @@
 
   programs.alkshell = {
     enable = true;
-    iconTheme = "NoExiste";
+    iconTheme = "Reversal-black-dark";
     settings = { version = 1; };
   };
 
