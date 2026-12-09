@@ -8,6 +8,7 @@
     ../modules/home/rofi.nix
     ../modules/home/notifications.nix
     ../modules/home/wallpaper.nix
+    inputs.alkshell.homeManagerModules.default
   ];
 
   home.username = "alonso";
@@ -16,6 +17,12 @@
 
   programs.home-manager.enable = true;
   programs.vinegar.enable = true;
+
+  programs.alkshell = {
+    enable = true;
+    iconTheme = "Reversal-black-dark";
+    settings = { version = 1; };
+  };
 
   home.packages = with pkgs; [
     swappy

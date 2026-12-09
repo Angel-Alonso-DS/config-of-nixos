@@ -14,6 +14,12 @@
       inputs.nixpkgs.follows = "nixpkgs-desktop";
     };
 
+    alkshell = {
+      url = "git+file:///home/alonso/Documentos/GitRepos/Alkshell?ref=n0-skeleton";
+      inputs.nixpkgs.follows = "nixpkgs-desktop";
+      inputs.home-manager.follows = "home-manager-desktop";
+    };
+
     nix-snapd = {
       url = "github:nix-community/nix-snapd/f7694a0e26d890e285137e1b726b1b44038805c4";
       inputs.nixpkgs.follows = "nixpkgs-desktop";
