@@ -14,7 +14,7 @@
   programs.alkshell = {
     enable = true;
     iconTheme = "Reversal-black-dark";
-    settings = { version = 1; };
+    settings = { version = 1; profile = "minimal"; };
   };
 
   home.username = "alonso";
