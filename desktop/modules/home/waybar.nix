@@ -104,8 +104,8 @@
         height = 0;
         width = 0;
         margin-top = 0;
-        margin-left = 0;
-        margin-right = 0;
+        margin-left = 4;
+        margin-right = 4;
         spacing = 0;
         mode = "dock";
         reload_style_on_change = true;
