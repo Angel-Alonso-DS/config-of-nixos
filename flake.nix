@@ -15,7 +15,7 @@
     };
 
     alkshell = {
-      url = "git+file:///home/alonso/Documents/GitRepos/Alkshell?ref=main";
+      url = "github:Angel-Alonso-DS/Alkshell";
       inputs.nixpkgs.follows = "nixpkgs-laptop";
       inputs.home-manager.follows = "home-manager-laptop";
     };

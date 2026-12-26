@@ -12,16 +12,15 @@
       "locked": {
         "lastModified": 1798277304,
         "narHash": "sha256-WIJFk/GKRHa0lK2eXPYSiTTOKp1PSZUtvEVyclJBSts=",
-        "ref": "main",
+        "owner": "Angel-Alonso-DS",
+        "repo": "Alkshell",
         "rev": "150e1040625e95d02a9cb4b339adc943c6f2cc0d",
-        "revCount": 10,
-        "type": "git",
-        "url": "file:///home/alonso/Documents/GitRepos/Alkshell"
+        "type": "github"
       },
       "original": {
-        "ref": "main",
-        "type": "git",
-        "url": "file:///home/alonso/Documents/GitRepos/Alkshell"
+        "owner": "Angel-Alonso-DS",
+        "repo": "Alkshell",
+        "type": "github"
       }
     },
     "bedrock-on-linux": {
