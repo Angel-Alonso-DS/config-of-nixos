@@ -15,7 +15,7 @@
     };
 
     alkshell = {
-      url = "git+file:///home/alonso/Documents/GitRepos/Alkshell?ref=n3-bar-full";
+      url = "git+file:///home/alonso/Documents/GitRepos/Alkshell?ref=main";
       inputs.nixpkgs.follows = "nixpkgs-laptop";
       inputs.home-manager.follows = "home-manager-laptop";
     };
