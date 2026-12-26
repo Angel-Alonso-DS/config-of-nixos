@@ -133,6 +133,10 @@ hl.config({
     misc = {
         force_default_wallpaper = -1,
         disable_hyprland_logo   = false,
+        -- Red de seguridad: si la pantalla queda en dpms off (p. ej. hypridle pierde el resumed
+        -- al soltarse un inhibidor), la entrada la enciende.
+        key_press_enables_dpms  = true,
+        mouse_move_enables_dpms = true,
     },
 })
 
