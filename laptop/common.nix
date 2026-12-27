@@ -41,7 +41,7 @@ in
       efiInstallAsRemovable = true;
       device = "nodev";
       useOSProber = true;
-      configurationLimit = 5;
+      configurationLimit = 30;
     };
   };
 

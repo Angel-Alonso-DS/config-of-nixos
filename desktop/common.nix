@@ -19,7 +19,7 @@ in
     efiSupport = true;
     efiInstallAsRemovable = false;
     device = "nodev";
-    configurationLimit = 10;
+    configurationLimit = 30;
   };
 
   boot.kernelModules = [ "coretemp" "nct6775" ];
