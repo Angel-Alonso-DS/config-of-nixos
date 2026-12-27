@@ -2,9 +2,9 @@
   description = "NixOS multi-host configurations for nixos-alons and nixos-desktop";
 
   inputs = {
-    nixpkgs-laptop.url = "github:NixOS/nixpkgs/f3a73bcf5d1c5b75a66cf35a48957e30d41d647a";
+    nixpkgs-laptop.url = "github:NixOS/nixpkgs/a70507a5bf7d2cf17e49402ec3da4471a4d2867d";
     home-manager-laptop = {
-      url = "github:nix-community/home-manager/24f8f8e786f87d6a818e1746cb2389bf922afdab";
+      url = "github:nix-community/home-manager/9119e111003c5f7bacaf5c51e554f93d8c32f1f1";
       inputs.nixpkgs.follows = "nixpkgs-laptop";
     };
 
