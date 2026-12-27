@@ -12,7 +12,7 @@
   ];
 
   programs.alkshell = {
-    enable = true;
+    enable = false;
     iconTheme = "Reversal-black-dark";
     settings = { version = 1; };
   };
