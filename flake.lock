@@ -1,5 +1,28 @@
 {
   "nodes": {
+    "alkshell": {
+      "inputs": {
+        "home-manager": [
+          "home-manager-laptop"
+        ],
+        "nixpkgs": [
+          "nixpkgs-laptop"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798277304,
+        "narHash": "sha256-WIJFk/GKRHa0lK2eXPYSiTTOKp1PSZUtvEVyclJBSts=",
+        "owner": "Angel-Alonso-DS",
+        "repo": "Alkshell",
+        "rev": "150e1040625e95d02a9cb4b339adc943c6f2cc0d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Angel-Alonso-DS",
+        "repo": "Alkshell",
+        "type": "github"
+      }
+    },
     "bedrock-on-linux": {
       "inputs": {
         "nixpkgs": "nixpkgs"
@@ -261,6 +284,7 @@
     },
     "root": {
       "inputs": {
+        "alkshell": "alkshell",
         "bedrock-on-linux": "bedrock-on-linux",
         "home-manager-desktop": "home-manager-desktop",
         "home-manager-laptop": "home-manager-laptop",
