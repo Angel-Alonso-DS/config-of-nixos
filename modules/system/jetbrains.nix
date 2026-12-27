@@ -2,7 +2,8 @@
 { config, pkgs, lib, ... }:
 {
   environment.systemPackages = [
-    pkgs.jetbrains.idea
+    # nixpkgs 26.11 lo renombra a intellij-idea, que no existe en 26.05.
+    (pkgs.intellij-idea or pkgs.jetbrains.idea)
     pkgs.scenebuilder
   ];
 

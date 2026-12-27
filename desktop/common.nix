@@ -167,8 +167,9 @@ in
 
     unrar
 
-    antigravity
-    antigravity-fhs
+    # Nombres de 26.11 si existen; en 26.05, los anteriores.
+    (pkgs.antigravity-ide or pkgs.antigravity)
+    (pkgs.antigravity-ide-fhs or pkgs.antigravity-fhs)
 
     htop
     btop
@@ -181,7 +182,8 @@ in
     darkly
     kdePackages.breeze-gtk
 
-    libreoffice-fresh
+    # En 26.11 libreoffice-fresh es un alias con aviso; en 26.05 no existe libreoffice-stable.
+    (pkgs.libreoffice-stable or pkgs.libreoffice-fresh)
 
   ] ++ development.mobile ++ [
   ];
