@@ -27,8 +27,8 @@ with pkgs;
   ];
 
   php = [
-    php82
-    php82Packages.composer
+    php83
+    php83Packages.composer
   ];
 
   databaseClients = [

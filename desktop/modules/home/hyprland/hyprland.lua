@@ -11,6 +11,13 @@ smw.setup({
     enable_persistent_workspaces = true,
 })
 
+-- split-monitor-workspaces 0.57 lee monitor_priority al conectarse cada monitor;
+-- si HDMI-A-1 llega antes que DP-1, los dos reciben 1-5. Se fijan aquí.
+local smw_globals = require("globals")
+for i, name in ipairs(smw_globals.cfg.monitor_priority) do
+    smw_globals.monitor_priorities[name] = { value = i - 1, from_config = true }
+end
+
 ------------------
 ---- MONITORS ----
 ------------------
@@ -103,7 +110,8 @@ hl.curve("easeInOutCubic", { type = "bezier", points = { { 0.65, 0.05 }, { 0.36,
 hl.curve("linear",         { type = "bezier", points = { { 0, 0 },       { 1, 1 } } })
 hl.curve("almostLinear",   { type = "bezier", points = { { 0.5, 0.5 },   { 0.75, 1 } } })
 hl.curve("quick",          { type = "bezier", points = { { 0.15, 0 },    { 0.1, 1 } } })
-hl.curve("easy",           { type = "spring", mass = 1, stiffness = 71.2633, dampening = 15.8273644 })
+-- x4 speed: hyprutils >= 0.14 integrates springs in real time; 0.13 ran them faster than configured.
+hl.curve("easy",           { type = "spring", mass = 1, stiffness = 1140.21, damping = 63.31 })
 
 hl.animation({ leaf = "global",        enabled = true, speed = 10,   bezier = "default" })
 hl.animation({ leaf = "border",        enabled = true, speed = 5.39, bezier = "easeOutQuint" })
@@ -133,6 +141,10 @@ hl.config({
     misc = {
         force_default_wallpaper = -1,
         disable_hyprland_logo   = false,
+        -- Red de seguridad: si la pantalla queda en dpms off (p. ej. hypridle pierde el resumed
+        -- al soltarse un inhibidor), la entrada la enciende.
+        key_press_enables_dpms  = true,
+        mouse_move_enables_dpms = true,
     },
 })
 
