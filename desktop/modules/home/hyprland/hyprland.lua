@@ -11,6 +11,13 @@ smw.setup({
     enable_persistent_workspaces = true,
 })
 
+-- split-monitor-workspaces 0.57 lee monitor_priority al conectarse cada monitor;
+-- si HDMI-A-1 llega antes que DP-1, los dos reciben 1-5. Se fijan aquí.
+local smw_globals = require("globals")
+for i, name in ipairs(smw_globals.cfg.monitor_priority) do
+    smw_globals.monitor_priorities[name] = { value = i - 1, from_config = true }
+end
+
 ------------------
 ---- MONITORS ----
 ------------------
