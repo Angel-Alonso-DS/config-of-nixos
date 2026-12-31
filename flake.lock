@@ -10,17 +10,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1798657595,
-        "narHash": "sha256-PhzedRw4e37+Hmnkni5FImB4ASZQyCgnOTYfnYM+fkc=",
+        "lastModified": 1798740871,
+        "narHash": "sha256-VLt5K8V5UvK+pz6pWJk9pzKAe7FllQOZH6WGpWdOV9s=",
         "owner": "Angel-Alonso-DS",
         "repo": "Alkshell",
-        "rev": "bc23bfaaea3ee0fd6c22b390d363217985b4d951",
+        "rev": "f5f3252f94963310c757c3e774e863f3dfe820db",
         "type": "github"
       },
       "original": {
         "owner": "Angel-Alonso-DS",
         "repo": "Alkshell",
-        "rev": "bc23bfaaea3ee0fd6c22b390d363217985b4d951",
+        "rev": "f5f3252f94963310c757c3e774e863f3dfe820db",
         "type": "github"
       }
     },

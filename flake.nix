@@ -15,7 +15,7 @@
     };
 
     alkshell = {
-      url = "github:Angel-Alonso-DS/Alkshell/bc23bfaaea3ee0fd6c22b390d363217985b4d951";
+      url = "github:Angel-Alonso-DS/Alkshell/f5f3252f94963310c757c3e774e863f3dfe820db";
       inputs.nixpkgs.follows = "nixpkgs-laptop";
       inputs.home-manager.follows = "home-manager-laptop";
     };
