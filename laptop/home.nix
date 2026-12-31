@@ -8,7 +8,14 @@
     ../modules/home/rofi.nix
     ../modules/home/notifications.nix
     ../modules/home/wallpaper.nix
+    inputs.alkshell.homeManagerModules.default
   ];
+
+  programs.alkshell = {
+    enable = false;
+    iconTheme = "Reversal-black-dark";
+    settings = { version = 1; };
+  };
 
   home.username = "alonso";
   home.homeDirectory = "/home/alonso";

@@ -1,4 +1,4 @@
-{ pkgs, config, ... }:
+{ pkgs, config, options, ... }:
 
 {
   # theme.rasi y shared/*.rasi como archivos reales en ~/.config/rofi/,
@@ -19,9 +19,11 @@
     # Con este string, config.rasi generado apunta directo al archivo real
     # gestionado arriba por xdg.configFile.
     theme = "${config.xdg.configHome}/rofi/theme.rasi";
-
-    # drun + run + filebrowser + window, con mode-switcher en el tema.
-    extraConfig = {
+  }
+  # drun + run + filebrowser + window, con mode-switcher en el tema.
+  # Home Manager 26.11 renombra extraConfig a settings; 26.05 solo tiene el primero.
+  // {
+    ${if options.programs.rofi ? settings then "settings" else "extraConfig"} = {
       modi = "drun,run,filebrowser,window";
       show-icons = true;
       drun-display-format = "{name}";

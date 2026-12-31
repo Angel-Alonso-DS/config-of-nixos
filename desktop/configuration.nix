@@ -12,6 +12,22 @@
     ./roblox-dev.nix
     ../modules/system/nix-editor.nix
   ];
+  # hyprlock 0.9.7 transforma dos veces la captura de fondo en un monitor rotado
+  # (DP-1). Arreglado río arriba en 69dc06a, incluido en 0.9.8: quitar este
+  # parche cuando nixpkgs traiga esa versión.
+  nixpkgs.overlays = [
+    (final: prev: {
+      hyprlock = prev.hyprlock.overrideAttrs (old: {
+        patches = (old.patches or [ ]) ++ [
+          (final.fetchpatch {
+            url = "https://github.com/hyprwm/hyprlock/commit/69dc06ac0e04c75a95b1ffdf71992bfb03663c3f.patch";
+            hash = "sha256-8rv4kKGonK6L/h+sv2tiyWv0BvN/6sfUx/21I9txXlg=";
+          })
+        ];
+      });
+    })
+  ];
+
   # Montaje automático de discos
   fileSystems = {
     # Disco de backup de Linux (ext4)
